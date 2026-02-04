@@ -22,7 +22,7 @@ https://github.com/AequaIis/composerml/tree/main/.github/workflows
 
 ## Overview
 
-Datamint is a lightweight Python library for music generation built on a fully custom neural-network engine, inspired by the micrograd repo by Andrej Karpathy  
+composerml is a lightweight Python library for music generation built on a fully custom neural-network engine, inspired by the micrograd repo by Andrej Karpathy  
 It contains modular MLP components, training utilities, and a complete pipeline for preparing MIDI data to train a model to generate new music.
 
 ### Sub-Package 1 - Models
